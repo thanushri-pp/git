@@ -1,0 +1,26 @@
+mkdir OriginalRepo
+cd OriginalRepo
+git init
+echo Hello > file.txt
+git add .
+git commit -m "Initial Commit"
+cd ..
+git clone OriginalRepo ClonedRepo
+cd ClonedRepo
+echo New Data >> file.txt
+git add .
+git commit -m "Updated File"
+git log
+
+OR
+
+# Create a repository on GitHub first
+# Copy its URL
+
+git clone https://github.com/username/repository-name.git
+cd repository-name
+echo New Data >> file1.txt
+git add .
+git commit -m "Updated File"
+git push origin main
+git remote -v
